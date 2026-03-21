@@ -22,5 +22,10 @@
     <string name="codigo">Código</string>
     <string name="validar_codigo_enviado">Validar código enviado</string>
     <string name="cambiar">Cambiar</string>
+    <string name="inicio">Inicio</string>
+    <string name="menu">Menú</string>
+    <string name="favoritos">Favoritos</string>
+    <string name="perfil">Perfil</string>
+    <string name="carrito">Carrito</string>
 
 </resources>
